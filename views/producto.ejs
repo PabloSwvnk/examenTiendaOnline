@@ -1,1 +1,10 @@
-
+<%- include('partials/header', { titulo: titulo }) %>
+<article class="post-full">
+  <h1><%= camiseta.nombre %></h1>
+  <p class="meta"><%= camiseta.estilo %> · <%= camiseta.color %></p>
+  <p><%= camiseta.precio %> €</p>
+  <% camiseta.imagenes.forEach(function(img) { %>
+    <img src="<%= img %>" alt="<%= camiseta.nombre %>">
+  <% }); %>
+</article>
+<%- include('partials/footer') %>
