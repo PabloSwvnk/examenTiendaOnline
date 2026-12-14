@@ -1,0 +1,15 @@
+<%- include('partials/header', { titulo: titulo }) %>
+<h1>Camisetas en oferta</h1>
+<section class="post-list">
+  <% camisetas.forEach(function(camiseta) { %>
+    <article class="post-card">
+      <img src="<%= camiseta.imagenes[0] %>" alt="<%= camiseta.nombre %>">
+      <div class="post-card-body">
+        <h2><%= camiseta.nombre %></h2>
+        <p class="meta"><%= camiseta.estilo %> · <%= camiseta.color %> · Talla <%= camiseta.talla %></p>
+        <p><%= camiseta.precio %> €</p>
+      </div>
+    </article>
+  <% }); %>
+</section>
+<%- include('partials/footer') %>
